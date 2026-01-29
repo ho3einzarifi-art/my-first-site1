@@ -1,19 +1,87 @@
 <!DOCTYPE html>
-<html lang="fa">
-<head>
-  <meta charset="UTF-8">
-  <title>سایت اول من</title>
-</head>
-<body>
-
-<h1 id="text">هنوز گلی زده نشده</h1>
-<button onclick="changeText()">گللللل ⚽</button>
-
-<script>
-  function changeText() {
-    document.getElementById("text").innerText = "گللللل ⚽🔥";
-  }
-</script>
-
-</body>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <title>سایت آموزش طراحی سایت</title>
+        <style>
+            h1{color: aqua;
+            text-align:center;}
+            body{background-color:#f5f5f5;
+         font-family: tahoma;}
+         p{color:#333;
+         margin:20px}
+         a{color: chartreuse;
+         font-family:"B Nazanin",tahoma;}
+         .red-text{color:red;}
+         #title{text-align: center;
+         color: green;}
+         .text{color: blue;font-size: 18px;}
+         .box{background-color:#eee;padding: 5px 50px;border: 2px solid blue;margin: 100px;}
+         *{box-sizing: border-box;}
+         .hossein{padding: 5px 10px;border: 5px double red;background-color: #eee;margin: 20px;font-family: "b nazanin";color:aqua;display: flex;
+         flex-direction: row;gap: 20px;align-items: center;justify-content: center;}
+         .meno{list-style: none;padding: 0;margin: 0%;display: flex;gap: 20px;justify-content: flex-start;}
+         .navbar{background-color:gray;padding: 15px;}
+         .meno a{color: #eee;text-decoration: none;font-size: 16px;}
+         .meno a:hover{color: yellow;}
+         .card{width: 250px;border: 1px solid gold;padding: 15px;border-radius: 10px;}
+         .card img{width: 100%;border-radius:8px;}
+         .card h2{margin: 10px 0;text-align: center;}
+         .card p{font-size: 14px;color: #555;text-align:center}
+         .card button{width:100%;padding:10px;background-color:red;color:white;border:none;border-radius: 6px;}
+         .card :hover{box-shadow: 10px 0 10px rgba(0,0,0,0.2);}
+         .card a{font-family: "b nazanin";color: white;font-size: 20px;text-decoration: none;}
+         .card a:hover{color: aqua;}
+         @media (max-width: 768px) {p{color: rgb(0, 255, 60); }}
+         </style>
+         <meta name="viewport"
+         content="white=device-width,initial-scale=1.0">
+    </head>
+    <body>
+        <h1>به نام خدا</h1>
+        <p>در این سایت می خواهم نحوه طراحی سایت رو آموزش بدیم<br>برای این کار به چند چیز نیاز داریم</p>
+        <ul><li>لپ تاپ یا کامپیوتر </li>
+     <li>اینترنت</li>
+     <li>گوگل کروم</li></ul>
+     <a href="https://my.medu.com">مای مدیو</a>
+     <img src="طبیعت.jpg" alt="سبز" width="500">
+     <p class="red-text">این متن قرمزه</p>
+     <h1 id="title">سایت من</h1>
+     <p class="text">این پاراگراف اول است</p>
+     <p class="text">این پاراگراف دوم است</p>
+     <p>این بدون کلاس است</p>
+     <div class="box">این یک باکس تمرینی است</div>
+     <div class="hossein">
+        <div class="box">1</div>
+     <div class="box">2</div>
+     <div class="box">3</div>
+     </div>
+     <nav class="navbar">
+        <ul class="meno">
+            <li><a href="#">خانه</a></li>
+            <li><a href="#">درباره ما</a></li>
+            <li><a href="#">خدمات</a></li>
+            <li><a href="09158724096">تماس</a></li>
+        </ul>
+     </nav>
+     <div class="card">
+        <img src="طبیعت.jpg"alt="عکس محصول">
+        <h2>سبزه</h2>
+        <p>قیمت 20000 تومان</p>
+        <button><a href="my.medu.ir">خرید</a></button>
+     </div>
+     <div class="card">
+        <img src="پسته.jpg"alt="عکس محصول">
+        <h2>پسته</h2>
+        <p>قیمت 1.000.000تومان</p>
+        <button><a href="ffffff">خرید</a></button>
+     </div>
+     <button id="btn">کلیک کن</button>
+     <p id="text">به نام خدا</p>
+     <button id="ali">بزنی متن عوض میشه</button>
+     <script>
+        document.getElementById("btn").onclick=function(){alert("سلام حسین");}
+        document.getElementById("ali").onclick=function(){document.getElementById("text").innerText="متن عوض شد";display="block";}
+     </script>
+    </body>
 </html>
